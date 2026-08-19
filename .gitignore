@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+temp_*.csv
+node_modules/
+dist/
+.env
+*.db

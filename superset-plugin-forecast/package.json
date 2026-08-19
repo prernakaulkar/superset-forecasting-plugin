@@ -1,0 +1,12 @@
+{
+  "name": "superset-plugin-forecast",
+  "version": "1.0.0",
+  "description": "Forecasting Plugin for Apache Superset",
+  "main": "dist/forecast-plugin.js",
+  "scripts": {
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
